@@ -1,0 +1,4 @@
+rootProject.name = "sensetime-trtc-android"
+include ':app'
+include ':Common'
+include ':Debug'
